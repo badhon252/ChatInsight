@@ -70,11 +70,8 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 *.key
 *.env.local
-.env.test
-.env.production
 .env.example
 
 # parcel-bundler cache (https://parceljs.org/)
@@ -121,3 +118,4 @@ dist
 .pnp.*
 
 
+config.bat
